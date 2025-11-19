@@ -1,0 +1,14 @@
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\bin\Debug\net9.0\Week_04_Workshop.exe
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\bin\Debug\net9.0\Week_04_Workshop.deps.json
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\bin\Debug\net9.0\Week_04_Workshop.runtimeconfig.json
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\bin\Debug\net9.0\Week_04_Workshop.dll
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\bin\Debug\net9.0\Week_04_Workshop.pdb
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.AssemblyInfoInputs.cache
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.AssemblyInfo.cs
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.csproj.CoreCompileInputs.cache
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.dll
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\refint\Week_04_Workshop.dll
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.pdb
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\Week_04_Workshop.genruntimeconfig.cache
+C:\Users\sales\source\repos\Week_04_Workshop\Week_04_Workshop\obj\Debug\net9.0\ref\Week_04_Workshop.dll
